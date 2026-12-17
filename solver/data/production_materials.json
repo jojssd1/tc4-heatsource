@@ -1,0 +1,37 @@
+{
+  "profile_id": "tc4_production_8000K_20261117",
+  "thermal_card": "tc4_lpbf_thermal_extrapolated_8000K.json",
+  "thermal_card_sha256": "b90e8efb7700949ec8a0c94401032b656ec9a426eb0ffe30e044156a4ee41914",
+  "release_note": "Release copy: three absolute local filesystem paths in thermal-card provenance metadata were replaced by their file names. Numeric tables are unchanged from the internal production card.",
+  "evaporation_card": "tc4_evaporation_extrapolated_8000K.json",
+  "evaporation_card_sha256": "251eb226ff4a8a8c0174c6f0d61068c66a6806582ea1ce55193228adffd70e06",
+  "evaporation_branch": "janaf_nasa",
+  "T_sub_K": 300.0,
+  "enthalpy_temperature_range_K": [
+    250.0,
+    8000.0
+  ],
+  "diagnostic_guard_start_K": 6000.0,
+  "diagnostic_guard_limit_K": 8000.0,
+  "card_values_modified": false,
+  "user_authorized_production_activation": true,
+  "physical_validation_to8000K_established": false,
+  "preprocessing_reference": {
+    "criterion": "solidus",
+    "T_solidus_K": 1878.15,
+    "T_sub_K": 300.0,
+    "rho_ref_kg_m3": 4405.0,
+    "cp_ref_J_kg_K": 787.826,
+    "k_ref_W_m_K": 23.241000000000003,
+    "alpha_ref_m2_s": 6.69697362519936e-06,
+    "reference_property_temperature_K": 1878.15,
+    "conductivity_convention": "same as TC4Material: (2*k_xy+k_z)/3",
+    "h_solidus_J_m3": 4680843904.452137,
+    "enthalpy_definition": "rho_ref * integral from T_sub to T_solidus of cp(T) dT; exact piecewise-linear integral",
+    "full_fusion_latent_heat_added": false,
+    "r0_m": 4e-05,
+    "radius_convention": "1/e^2 intensity radius as used by the accepted heat-source kernel"
+  },
+  "historical_reference_path": "pure-final/stage2_presolver_preprocessing/reference/material_reference.json",
+  "user_archive_sha256": "f84b4352db736b72366b25c6ea075ada62ef62289c4d77d17f7953037ff0ee83"
+}

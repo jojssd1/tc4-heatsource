@@ -1,0 +1,16 @@
+Data and documentation licence
+
+The Ti-6Al-4V material cards in solver/data/ and the tables derived from them
+are licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt the material for any purpose, provided you
+give appropriate credit, provide a link to the licence, and indicate if changes
+were made.
+
+The 6000-8000 K interval of the cards is a numerical guard band (not an
+experimentally validated material relation) and the cards are provided without
+warranty of any kind. See the README and the provenance metadata inside the
+card JSON files for details and limits.
